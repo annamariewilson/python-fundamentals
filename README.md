@@ -20,7 +20,8 @@ This repository documents my hands-on learning through programming exercises and
 
 | Project | Concepts |
 | --- | --- |
-| Reimbursement Variance | Variables, arithmetic, conditional logic |
+| [Reimbursement Variance](01_fundamentals/reimbursement_variance.py) | Variables, arithmetic, conditional logic |
+
 
 ## Technologies
 
